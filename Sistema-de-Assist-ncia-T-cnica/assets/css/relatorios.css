@@ -1,0 +1,105 @@
+/* RESET E BASE */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color:var(--background-color);
+  color: var(--cor-texto);
+}
+
+/* header */
+header {
+  background-color: var(--cor-cabecalho);
+  color: var(--cor-texto-cabecalho);
+  padding: 20px;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 2rem;
+}
+/* fim */
+
+main {
+  max-width: 1200px;
+  margin: 20px auto;
+  padding: 0 20px;
+}
+
+/* FILTROS (PADRÃO ÚNICO) */
+.filtro-bloco {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 24px;
+  background-color: var(--cor-fundo-filtro);
+  padding: 16px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  align-items: flex-end;
+}
+
+.filtro-bloco h3 {
+  width: 100%;
+  font-size: 1.1rem;
+  color: var(--cor-texto-cabecalho);
+  margin-bottom: 8px;
+}
+
+.filtro-campo {
+  display: flex;
+  flex-direction: column;
+  min-width: 180px;
+}
+
+.filtro-campo label {
+  font-weight: 500;
+  font-size: 0.9rem;
+  margin-bottom: 4px;
+}
+
+.filtro-campo input,
+.filtro-campo select {
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: 1px solid var(--cor-borda-input);
+}
+
+.filtro-bloco button {
+  background-color: var(--cor-fundo-botao);
+  color: var(--cor-texto-botao);
+  border: none;
+  padding: 8px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.filtro-bloco button:hover {
+  background-color: var(--cor-fundo-botao-hover);
+}
+/* fim */
+
+/* RESPONSIVO */
+@media (max-width: 768px) {
+  .filtro-bloco {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .filtro-bloco button {
+    width: 100%;
+  }
+}
+
+
+.topo-acoes {
+  margin-bottom: 16px;
+}
+
+

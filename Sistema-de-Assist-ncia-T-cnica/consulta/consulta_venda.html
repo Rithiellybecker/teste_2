@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consulta de Vendas</title>
+    <link rel="stylesheet" href="../css/global.css">
+    <link rel="stylesheet" href="./../assets/css/tabela.css">
+    <link rel="stylesheet" href="../css/botoes.css">
+
+</html>
+
+<body>
+
+    <section class="search-section">
+        <label class="search-label" for="searchInput">Pesquisar Cliente:</label>
+        <input class="search-input" type="text" id="searchInput" placeholder="Pesquisar clientes..."
+            onkeyup="filterClients()">
+    </section>
+
+    <div class="topo-acoes">
+        <a href="../dashboard.html" class="btn-voltar">← Voltar</a>
+    </div>
+
+    <section class="table-section">
+
+        <table class="tableclass" id="tabela-venda">
+            <caption class="caption-table">Consulta de Vendas</caption>
+            <thead>
+                <tr>
+                    <th>Marca</th>
+                    <th>Modelo</th>
+                    <th>Valor</th>
+                    <th>Data</th>
+                </tr>
+            </thead>
+            <tbody id="tbody-venda">
+
+            </tbody>
+        </table>
+    </section>
+    <script src="../js/consulta/consulta_venda.js"></script>
+</body>
